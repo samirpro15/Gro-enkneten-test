@@ -171,7 +171,7 @@
         "Anmeldung bei Zuzug aus dem Ausland": {
           "status": "ok",
           "available": [
-            "16.12.2026, 08:00 Uhr",
+            "16.12.2026, 08:45 Uhr",
             "28.12.2026, 08:00 Uhr"
           ]
         },
@@ -213,7 +213,7 @@
         "Vorläufige Dokumente": {
           "status": "ok",
           "available": [
-            "16.12.2026, 08:00 Uhr",
+            "16.12.2026, 08:45 Uhr",
             "28.12.2026, 08:00 Uhr"
           ]
         },
@@ -227,21 +227,21 @@
         "Ausfuhrkennzeichen (Export)": {
           "status": "ok",
           "available": [
-            "16.12.2026, 08:00 Uhr",
+            "16.12.2026, 08:45 Uhr",
             "28.12.2026, 08:00 Uhr"
           ]
         },
         "Import / Oldtimer / Wohnmobile": {
           "status": "ok",
           "available": [
-            "16.12.2026, 08:00 Uhr",
+            "16.12.2026, 08:45 Uhr",
             "28.12.2026, 08:00 Uhr"
           ]
         },
         "Kfz-Anmeldung/ Umschreibung": {
           "status": "ok",
           "available": [
-            "16.12.2026, 08:00 Uhr",
+            "16.12.2026, 08:45 Uhr",
             "28.12.2026, 08:00 Uhr"
           ]
         },
@@ -255,14 +255,14 @@
         "Kurzzeitkennzeichen": {
           "status": "ok",
           "available": [
-            "16.12.2026, 08:00 Uhr",
+            "16.12.2026, 08:45 Uhr",
             "28.12.2026, 08:00 Uhr"
           ]
         },
         "Großkunde / Händler": {
           "status": "ok",
           "available": [
-            "16.12.2026, 08:00 Uhr",
+            "16.12.2026, 08:45 Uhr",
             "28.12.2026, 08:00 Uhr"
           ]
         },
@@ -282,7 +282,7 @@
         "Verlust/Diebstahl Kennzeichen": {
           "status": "ok",
           "available": [
-            "16.12.2026, 08:00 Uhr",
+            "16.12.2026, 08:45 Uhr",
             "28.12.2026, 08:00 Uhr"
           ]
         },
@@ -330,5 +330,5 @@
       }
     }
   },
-  "last_checked": "2026-12-12T17:36:15.563315+00:00"
+  "last_checked": "2026-12-13T07:04:33.357331+00:00"
 }
