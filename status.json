@@ -19,61 +19,61 @@
         "Anmeldung aus dem Inland": {
           "status": "ok",
           "available": [
-            "21.12.2026, 11:35 Uhr"
+            "21.12.2026, 11:15 Uhr"
           ]
         },
         "Anmeldung aus dem Ausland": {
           "status": "ok",
           "available": [
-            "21.12.2026, 11:35 Uhr"
+            "21.12.2026, 11:15 Uhr"
           ]
         },
         "Ummeldung": {
           "status": "ok",
           "available": [
-            "21.12.2026, 11:35 Uhr"
+            "21.12.2026, 11:15 Uhr"
           ]
         },
         "Abmeldung": {
           "status": "ok",
           "available": [
-            "21.12.2026, 11:35 Uhr"
+            "21.12.2026, 11:15 Uhr"
           ]
         },
         "Meldebescheinigung": {
           "status": "ok",
           "available": [
-            "21.12.2026, 11:35 Uhr"
+            "21.12.2026, 11:15 Uhr"
           ]
         },
         "Erweiterte Meldebescheinigung": {
           "status": "ok",
           "available": [
-            "21.12.2026, 11:35 Uhr"
+            "21.12.2026, 11:15 Uhr"
           ]
         },
         "Haushaltsbescheinigung (Kindergeld)": {
           "status": "ok",
           "available": [
-            "21.12.2026, 11:35 Uhr"
+            "21.12.2026, 11:15 Uhr"
           ]
         },
         "Lebendbescheinigung (Rente)": {
           "status": "ok",
           "available": [
-            "21.12.2026, 11:35 Uhr"
+            "21.12.2026, 11:15 Uhr"
           ]
         },
         "Personalausweis beantragen": {
           "status": "ok",
           "available": [
-            "21.12.2026, 11:35 Uhr"
+            "21.12.2026, 11:15 Uhr"
           ]
         },
         "Reisepass beantragen": {
           "status": "ok",
           "available": [
-            "21.12.2026, 11:35 Uhr"
+            "21.12.2026, 11:15 Uhr"
           ]
         },
         "Abholung Personalausweis/Reisepass": {
@@ -85,7 +85,7 @@
         "ONLINE Funktion aktivieren / PIN neu setzen": {
           "status": "ok",
           "available": [
-            "21.12.2026, 11:35 Uhr"
+            "21.12.2026, 11:15 Uhr"
           ]
         },
         "Wohnortänderung im Reisepass": {
@@ -97,61 +97,61 @@
         "Befreiung von der Ausweispflicht": {
           "status": "ok",
           "available": [
-            "21.12.2026, 11:35 Uhr"
+            "21.12.2026, 11:15 Uhr"
           ]
         },
         "Steueridentifikationsnummer": {
           "status": "ok",
           "available": [
-            "21.12.2026, 11:35 Uhr"
+            "21.12.2026, 11:15 Uhr"
           ]
         },
         "Führungszeugnis": {
           "status": "ok",
           "available": [
-            "21.12.2026, 11:35 Uhr"
+            "21.12.2026, 11:15 Uhr"
           ]
         },
         "Erweitertes Führungszeugnis": {
           "status": "ok",
           "available": [
-            "21.12.2026, 11:35 Uhr"
+            "21.12.2026, 11:15 Uhr"
           ]
         },
         "Auszug aus dem Gewerbezentralregister": {
           "status": "ok",
           "available": [
-            "21.12.2026, 11:35 Uhr"
+            "21.12.2026, 11:15 Uhr"
           ]
         },
         "Untersuchungsberechtigungsschein": {
           "status": "ok",
           "available": [
-            "21.12.2026, 11:35 Uhr"
+            "21.12.2026, 11:15 Uhr"
           ]
         },
         "Auskunft aus dem Melderegister (Privat)": {
           "status": "ok",
           "available": [
-            "21.12.2026, 11:35 Uhr"
+            "21.12.2026, 11:15 Uhr"
           ]
         },
         "Auskunft aus dem Melderegister (Gewerblich)": {
           "status": "ok",
           "available": [
-            "21.12.2026, 11:35 Uhr"
+            "21.12.2026, 11:15 Uhr"
           ]
         },
         "Internationale Eheurkunde einreichen (oder anderen standesamtlichen Nachweis)": {
           "status": "ok",
           "available": [
-            "21.12.2026, 11:35 Uhr"
+            "21.12.2026, 11:15 Uhr"
           ]
         },
         "Beglaubigung": {
           "status": "ok",
           "available": [
-            "21.12.2026, 11:35 Uhr"
+            "21.12.2026, 11:15 Uhr"
           ]
         }
       }
@@ -263,7 +263,7 @@
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "30.12.2026, 08:00 Uhr"
+            "30.12.2026, 09:00 Uhr"
           ]
         },
         "Verlust Zulassungsbescheinigung Teil II (Fahrzeugbrief)": {
@@ -330,5 +330,5 @@
       }
     }
   },
-  "last_checked": "2026-12-19T13:40:56.414326+00:00"
+  "last_checked": "2026-12-19T17:53:49.176094+00:00"
 }
