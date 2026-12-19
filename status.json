@@ -19,61 +19,61 @@
         "Anmeldung aus dem Inland": {
           "status": "ok",
           "available": [
-            "21.12.2026, 11:15 Uhr"
+            "21.12.2026, 11:35 Uhr"
           ]
         },
         "Anmeldung aus dem Ausland": {
           "status": "ok",
           "available": [
-            "21.12.2026, 11:15 Uhr"
+            "21.12.2026, 11:35 Uhr"
           ]
         },
         "Ummeldung": {
           "status": "ok",
           "available": [
-            "21.12.2026, 09:45 Uhr"
+            "21.12.2026, 11:35 Uhr"
           ]
         },
         "Abmeldung": {
           "status": "ok",
           "available": [
-            "21.12.2026, 09:45 Uhr"
+            "21.12.2026, 11:35 Uhr"
           ]
         },
         "Meldebescheinigung": {
           "status": "ok",
           "available": [
-            "21.12.2026, 09:45 Uhr"
+            "21.12.2026, 11:35 Uhr"
           ]
         },
         "Erweiterte Meldebescheinigung": {
           "status": "ok",
           "available": [
-            "21.12.2026, 09:45 Uhr"
+            "21.12.2026, 11:35 Uhr"
           ]
         },
         "Haushaltsbescheinigung (Kindergeld)": {
           "status": "ok",
           "available": [
-            "21.12.2026, 09:45 Uhr"
+            "21.12.2026, 11:35 Uhr"
           ]
         },
         "Lebendbescheinigung (Rente)": {
           "status": "ok",
           "available": [
-            "21.12.2026, 09:45 Uhr"
+            "21.12.2026, 11:35 Uhr"
           ]
         },
         "Personalausweis beantragen": {
           "status": "ok",
           "available": [
-            "21.12.2026, 11:15 Uhr"
+            "21.12.2026, 11:35 Uhr"
           ]
         },
         "Reisepass beantragen": {
           "status": "ok",
           "available": [
-            "21.12.2026, 11:15 Uhr"
+            "21.12.2026, 11:35 Uhr"
           ]
         },
         "Abholung Personalausweis/Reisepass": {
@@ -85,7 +85,7 @@
         "ONLINE Funktion aktivieren / PIN neu setzen": {
           "status": "ok",
           "available": [
-            "21.12.2026, 09:45 Uhr"
+            "21.12.2026, 11:35 Uhr"
           ]
         },
         "Wohnortänderung im Reisepass": {
@@ -97,61 +97,61 @@
         "Befreiung von der Ausweispflicht": {
           "status": "ok",
           "available": [
-            "21.12.2026, 11:15 Uhr"
+            "21.12.2026, 11:35 Uhr"
           ]
         },
         "Steueridentifikationsnummer": {
           "status": "ok",
           "available": [
-            "21.12.2026, 09:45 Uhr"
+            "21.12.2026, 11:35 Uhr"
           ]
         },
         "Führungszeugnis": {
           "status": "ok",
           "available": [
-            "21.12.2026, 09:45 Uhr"
+            "21.12.2026, 11:35 Uhr"
           ]
         },
         "Erweitertes Führungszeugnis": {
           "status": "ok",
           "available": [
-            "21.12.2026, 09:45 Uhr"
+            "21.12.2026, 11:35 Uhr"
           ]
         },
         "Auszug aus dem Gewerbezentralregister": {
           "status": "ok",
           "available": [
-            "21.12.2026, 09:45 Uhr"
+            "21.12.2026, 11:35 Uhr"
           ]
         },
         "Untersuchungsberechtigungsschein": {
           "status": "ok",
           "available": [
-            "21.12.2026, 09:45 Uhr"
+            "21.12.2026, 11:35 Uhr"
           ]
         },
         "Auskunft aus dem Melderegister (Privat)": {
           "status": "ok",
           "available": [
-            "21.12.2026, 09:45 Uhr"
+            "21.12.2026, 11:35 Uhr"
           ]
         },
         "Auskunft aus dem Melderegister (Gewerblich)": {
           "status": "ok",
           "available": [
-            "21.12.2026, 09:45 Uhr"
+            "21.12.2026, 11:35 Uhr"
           ]
         },
         "Internationale Eheurkunde einreichen (oder anderen standesamtlichen Nachweis)": {
           "status": "ok",
           "available": [
-            "21.12.2026, 09:45 Uhr"
+            "21.12.2026, 11:35 Uhr"
           ]
         },
         "Beglaubigung": {
           "status": "ok",
           "available": [
-            "21.12.2026, 09:45 Uhr"
+            "21.12.2026, 11:35 Uhr"
           ]
         }
       }
@@ -165,98 +165,98 @@
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:15 Uhr"
+            "29.12.2026, 08:45 Uhr"
           ]
         },
         "Anmeldung bei Zuzug aus dem Ausland": {
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:45 Uhr"
+            "30.12.2026, 08:00 Uhr"
           ]
         },
         "Anmeldung bei Zuzug aus dem Inland": {
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:15 Uhr"
+            "29.12.2026, 08:45 Uhr"
           ]
         },
         "Beantragung eID-Karte für Unionsbürger": {
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:15 Uhr"
+            "29.12.2026, 08:45 Uhr"
           ]
         },
         "Personalausweis": {
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:15 Uhr"
+            "29.12.2026, 08:45 Uhr"
           ]
         },
         "Reisepass": {
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:15 Uhr"
+            "29.12.2026, 08:45 Uhr"
           ]
         },
         "Ummeldung innerhalb von Oldenburg": {
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:15 Uhr"
+            "29.12.2026, 08:45 Uhr"
           ]
         },
         "Vorläufige Dokumente": {
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:45 Uhr"
+            "30.12.2026, 08:00 Uhr"
           ]
         },
         "Änderungen (Kfz)": {
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:15 Uhr"
+            "29.12.2026, 08:45 Uhr"
           ]
         },
         "Ausfuhrkennzeichen (Export)": {
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:45 Uhr"
+            "30.12.2026, 08:00 Uhr"
           ]
         },
         "Import / Oldtimer / Wohnmobile": {
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:45 Uhr"
+            "30.12.2026, 08:00 Uhr"
           ]
         },
         "Kfz-Anmeldung/ Umschreibung": {
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:45 Uhr"
+            "30.12.2026, 08:00 Uhr"
           ]
         },
         "Kfz-Abmeldung": {
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:15 Uhr"
+            "29.12.2026, 08:45 Uhr"
           ]
         },
         "Kurzzeitkennzeichen": {
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:45 Uhr"
+            "30.12.2026, 08:00 Uhr"
           ]
         },
         "Großkunde / Händler": {
@@ -276,14 +276,14 @@
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:15 Uhr"
+            "29.12.2026, 08:45 Uhr"
           ]
         },
         "Verlust/Diebstahl Kennzeichen": {
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:45 Uhr"
+            "30.12.2026, 08:00 Uhr"
           ]
         },
         "Anmeldung/Umschreibung - finanzierte o. geleaste Fahrzeuge": {
@@ -296,39 +296,39 @@
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:15 Uhr"
+            "29.12.2026, 08:45 Uhr"
           ]
         },
         "Führungszeugnis": {
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:15 Uhr"
+            "29.12.2026, 08:45 Uhr"
           ]
         },
         "Gewerbezentralregister": {
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:15 Uhr"
+            "29.12.2026, 08:45 Uhr"
           ]
         },
         "Melde-/Haushalts-/Lebens-Bescheinigung": {
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:15 Uhr"
+            "29.12.2026, 08:45 Uhr"
           ]
         },
         "Sonstiges (Auskünfte, Steuer-ID, Untersuchungsberechtigungsschein)": {
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:15 Uhr"
+            "29.12.2026, 08:45 Uhr"
           ]
         }
       }
     }
   },
-  "last_checked": "2026-12-19T07:49:34.272658+00:00"
+  "last_checked": "2026-12-19T13:40:56.414326+00:00"
 }
