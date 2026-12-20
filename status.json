@@ -165,7 +165,7 @@
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:30 Uhr"
+            "21.12.2026, 08:00 Uhr"
           ]
         },
         "Anmeldung bei Zuzug aus dem Ausland": {
@@ -179,35 +179,35 @@
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:30 Uhr"
+            "21.12.2026, 08:00 Uhr"
           ]
         },
         "Beantragung eID-Karte für Unionsbürger": {
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:30 Uhr"
+            "21.12.2026, 08:00 Uhr"
           ]
         },
         "Personalausweis": {
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:30 Uhr"
+            "21.12.2026, 08:00 Uhr"
           ]
         },
         "Reisepass": {
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:30 Uhr"
+            "21.12.2026, 08:00 Uhr"
           ]
         },
         "Ummeldung innerhalb von Oldenburg": {
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:30 Uhr"
+            "21.12.2026, 08:00 Uhr"
           ]
         },
         "Vorläufige Dokumente": {
@@ -221,7 +221,7 @@
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:30 Uhr"
+            "21.12.2026, 08:00 Uhr"
           ]
         },
         "Ausfuhrkennzeichen (Export)": {
@@ -249,7 +249,7 @@
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:30 Uhr"
+            "21.12.2026, 08:00 Uhr"
           ]
         },
         "Kurzzeitkennzeichen": {
@@ -263,7 +263,7 @@
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "30.12.2026, 13:15 Uhr"
+            "30.12.2026, 13:45 Uhr"
           ]
         },
         "Verlust Zulassungsbescheinigung Teil II (Fahrzeugbrief)": {
@@ -276,7 +276,7 @@
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:30 Uhr"
+            "21.12.2026, 08:00 Uhr"
           ]
         },
         "Verlust/Diebstahl Kennzeichen": {
@@ -296,39 +296,39 @@
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:30 Uhr"
+            "21.12.2026, 08:00 Uhr"
           ]
         },
         "Führungszeugnis": {
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:30 Uhr"
+            "21.12.2026, 08:00 Uhr"
           ]
         },
         "Gewerbezentralregister": {
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:30 Uhr"
+            "21.12.2026, 08:00 Uhr"
           ]
         },
         "Melde-/Haushalts-/Lebens-Bescheinigung": {
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:30 Uhr"
+            "21.12.2026, 08:00 Uhr"
           ]
         },
         "Sonstiges (Auskünfte, Steuer-ID, Untersuchungsberechtigungsschein)": {
           "status": "ok",
           "available": [
             "05.01.2027, 08:00 Uhr",
-            "29.12.2026, 08:30 Uhr"
+            "21.12.2026, 08:00 Uhr"
           ]
         }
       }
     }
   },
-  "last_checked": "2026-12-20T02:09:05.241980+00:00"
+  "last_checked": "2026-12-20T07:59:31.513616+00:00"
 }
