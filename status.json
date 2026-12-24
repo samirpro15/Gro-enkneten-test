@@ -164,7 +164,7 @@
         "Abmeldung des Wohnsitzes": {
           "status": "ok",
           "available": [
-            "05.01.2027, 09:45 Uhr",
+            "05.01.2027, 10:45 Uhr",
             "07.01.2027, 08:30 Uhr"
           ]
         },
@@ -178,35 +178,35 @@
         "Anmeldung bei Zuzug aus dem Inland": {
           "status": "ok",
           "available": [
-            "05.01.2027, 09:45 Uhr",
+            "05.01.2027, 10:45 Uhr",
             "07.01.2027, 08:30 Uhr"
           ]
         },
         "Beantragung eID-Karte für Unionsbürger": {
           "status": "ok",
           "available": [
-            "05.01.2027, 09:45 Uhr",
+            "05.01.2027, 10:45 Uhr",
             "07.01.2027, 08:30 Uhr"
           ]
         },
         "Personalausweis": {
           "status": "ok",
           "available": [
-            "05.01.2027, 09:45 Uhr",
+            "05.01.2027, 10:45 Uhr",
             "07.01.2027, 08:30 Uhr"
           ]
         },
         "Reisepass": {
           "status": "ok",
           "available": [
-            "05.01.2027, 09:45 Uhr",
+            "05.01.2027, 10:45 Uhr",
             "07.01.2027, 08:30 Uhr"
           ]
         },
         "Ummeldung innerhalb von Oldenburg": {
           "status": "ok",
           "available": [
-            "05.01.2027, 09:45 Uhr",
+            "05.01.2027, 10:45 Uhr",
             "07.01.2027, 08:30 Uhr"
           ]
         },
@@ -220,7 +220,7 @@
         "Änderungen (Kfz)": {
           "status": "ok",
           "available": [
-            "05.01.2027, 09:45 Uhr",
+            "05.01.2027, 10:45 Uhr",
             "07.01.2027, 08:30 Uhr"
           ]
         },
@@ -248,7 +248,7 @@
         "Kfz-Abmeldung": {
           "status": "ok",
           "available": [
-            "05.01.2027, 09:45 Uhr",
+            "05.01.2027, 10:45 Uhr",
             "07.01.2027, 08:30 Uhr"
           ]
         },
@@ -275,7 +275,7 @@
         "Verlust Zulassungsbescheinigung Teil I (Fahrzeugschein)": {
           "status": "ok",
           "available": [
-            "05.01.2027, 09:45 Uhr",
+            "05.01.2027, 10:45 Uhr",
             "07.01.2027, 08:30 Uhr"
           ]
         },
@@ -295,40 +295,40 @@
         "Amtliche Beglaubigungen": {
           "status": "ok",
           "available": [
-            "05.01.2027, 09:45 Uhr",
+            "05.01.2027, 10:45 Uhr",
             "07.01.2027, 08:30 Uhr"
           ]
         },
         "Führungszeugnis": {
           "status": "ok",
           "available": [
-            "05.01.2027, 09:45 Uhr",
+            "05.01.2027, 10:45 Uhr",
             "07.01.2027, 08:30 Uhr"
           ]
         },
         "Gewerbezentralregister": {
           "status": "ok",
           "available": [
-            "05.01.2027, 09:45 Uhr",
+            "05.01.2027, 10:45 Uhr",
             "07.01.2027, 08:30 Uhr"
           ]
         },
         "Melde-/Haushalts-/Lebens-Bescheinigung": {
           "status": "ok",
           "available": [
-            "05.01.2027, 09:45 Uhr",
+            "05.01.2027, 10:45 Uhr",
             "07.01.2027, 08:30 Uhr"
           ]
         },
         "Sonstiges (Auskünfte, Steuer-ID, Untersuchungsberechtigungsschein)": {
           "status": "ok",
           "available": [
-            "05.01.2027, 09:45 Uhr",
+            "05.01.2027, 10:45 Uhr",
             "07.01.2027, 08:30 Uhr"
           ]
         }
       }
     }
   },
-  "last_checked": "2026-12-24T07:58:58.459193+00:00"
+  "last_checked": "2026-12-24T15:22:55.302028+00:00"
 }
