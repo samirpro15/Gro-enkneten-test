@@ -332,5 +332,5 @@
       "message": "HTTPSConnectionPool(host='terminvereinbarung.oldenburg.de', port=443): Max retries exceeded with url: /select2?md=1 (Caused by NewConnectionError(\"HTTPSConnection(host='terminvereinbarung.oldenburg.de', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
     }
   },
-  "last_checked": "2027-01-02T08:42:47.562552+00:00"
+  "last_checked": "2027-01-02T15:51:16.678280+00:00"
 }
